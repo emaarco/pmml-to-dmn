@@ -22,10 +22,10 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
     "@types/node": "26.6.6",
-    "dependency-cruiser": "18.7.2",
+    "dependency-cruiser": "18.9.0",
     "tsup": "9.0.0",
     "typescript": "6.0.3",
     "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   }
 }
