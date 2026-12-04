@@ -13,6 +13,7 @@ updates:
       include: "scope"
     cooldown:
       default-days: 7
+      semver-major-days: 14
     open-pull-requests-limit: 5
     groups:
       npm-patch-minor:
