@@ -20,7 +20,7 @@
     "check": "npm run build && npm run lint && npm run typecheck && npm run arch && npm run test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@types/node": "26.6.12",
     "dependency-cruiser": "18.9.1",
     "tsup": "9.0.0",
